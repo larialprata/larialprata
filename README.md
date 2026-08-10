@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,6,11,20&height=200&section=header&text=Larissa%20Prata&fontSize=70&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Engenharia%20%7C%20IoT%20%7C%20Campo&descSize=18&descAlignY=60&fontColor=FFFFFF" alt="Larissa Prata" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,6,11,20&height=200&section=header&text=Larissa%20Prata&fontSize=70&fontAlignY=38&desc=Estudante%20de%20Engenharia%20de%20Software%20%C2%B7%20Full%20Stack&descSize=18&descAlignY=60&fontColor=FFFFFF" alt="Larissa Prata" />
 </div>
 
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=E11D48&center=true&vCenter=true&width=780&lines=Eu+transformo+opera%C3%A7%C3%A3o+de+obra+em+software.;Sistemas+ponta+a+ponta+%E2%80%94+do+canteiro+ao+BI.;APIs+%C2%B7+Web+%C2%B7+Mobile+%C2%B7+IoT+%C2%B7+Dados." alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=E11D48&center=true&vCenter=true&width=780&lines=Oi%2C+eu+sou+a+Larissa.;Estudo+Engenharia+de+Software.;Construo+web%2C+mobile%2C+APIs+e+IoT.;Gosto+de+c%C3%B3digo+que+vai+pro+mundo+real." alt="typing" />
 
 </div>
 
@@ -13,7 +13,6 @@
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-larialprata-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/larialprata)
-[![Org](https://img.shields.io/badge/Dimensional-Engenharia-BE123C?style=for-the-badge&logo=building&logoColor=white)](https://github.com/dimensionalengenharia)
 [![Email](https://img.shields.io/badge/lari.alalprata@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lari.alalprata@gmail.com)
 [![Location](https://img.shields.io/badge/Brasil-0F172A?style=for-the-badge&logo=googlemaps&logoColor=white)](https://github.com/larialprata)
 
@@ -21,16 +20,17 @@
 
 ---
 
-## Quem eu sou
+## Sobre mim
 
-Sou **desenvolvedora full stack** na [Dimensional Engenharia](https://github.com/dimensionalengenharia).  
-Meu trabalho é tirar a operação da planilha e colocar no campo — com foto, GPS, QR Code, sensores e dashboards que a diretoria realmente usa.
+Oi — eu sou a **Larissa**.
 
-Não entrego só tela. Entrego o produto inteiro: **API, banco, web, mobile, IoT, deploy e BI**.
+Estudo **Engenharia de Software** e vivo no intervalo entre aprender e construir. Meu negócio é full stack: pegar uma ideia (ou uma dor) e virar produto — tela, API, banco, app no celular, às vezes até sensor.
 
-> Sistemas que sobrevivem a obra real: internet instável, operador com luva e decisão que não pode esperar o fim do mês.
+Hoje trabalho como desenvolvedora na Dimensional Engenharia, mas o que me define não é o crachá. É a vontade de fazer coisa que alguém usa de verdade.
 
-**EN** — Full-stack developer building production systems for construction ops: field apps, APIs, IoT telemetry and BI.
+> Eu gosto de software com cheiro de mundo real: foto, GPS, fila offline, dado que precisa bater.
+
+**EN** — Software Engineering student & full-stack developer. I build web, mobile, APIs and IoT — things people actually use.
 
 ---
 
@@ -39,35 +39,35 @@ Não entrego só tela. Entrego o produto inteiro: **API, banco, web, mobile, IoT
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏗️ Software para engenharia</h3>
-      Sistemas de operação para obra: equipamentos, combustível, contratos e gestão. Do cadastro ao relatório executivo.
+      <h3>💻 Full stack</h3>
+      Frontend, backend e banco no mesmo fluxo. React, TypeScript, NestJS, Express, PostgreSQL, Supabase — do login ao deploy.
     </td>
     <td width="50%" valign="top">
-      <h3>📱 Apps de campo</h3>
-      Web mobile e React Native com foto, GPS, QR e fila offline — feitos para quem trabalha no canteiro, não no escritório.
+      <h3>📱 Mobile e campo</h3>
+      Apps e web mobile com foto, GPS, QR Code e modo offline. Feitos pra funcionar longe do Wi-Fi perfeito.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📡 IoT e telemetria</h3>
-      Sensores → MQTT → banco → dashboard. Estação meteorológica em produção, com clima, chuva, vento e radiação em tempo quase real.
+      <h3>📡 IoT</h3>
+      Sensores falando MQTT, dado caindo no banco, dashboard no navegador. Clima, chuva, vento — telemetria de verdade.
     </td>
     <td width="50%" valign="top">
-      <h3>📊 APIs, dados e BI</h3>
-      Backends em NestJS e Express, PostgreSQL/MySQL/Supabase, integrações (Sienge), mapas, Excel e painéis para decisão.
+      <h3>📊 Dados e automação</h3>
+      APIs, BI, mapas, Excel, integrações e scripts que tiram trabalho repetitivo do caminho.
     </td>
   </tr>
 </table>
 
 ---
 
-## Projetos em destaque
+## Coisas que eu construí
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/larialprata/Controle-Equipamentos">Controle de Equipamentos</a></h3>
-      <p>Check-in e check-out de ativos por contrato. QR Code, horímetro, foto, GPS, BI com mapa e operação offline.</p>
+      <p>Quem retirou, quem devolveu, em qual contrato. QR, horímetro, foto, GPS, BI e operação offline.</p>
       <p>
         <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" />
         <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
@@ -77,7 +77,7 @@ Não entrego só tela. Entrego o produto inteiro: **API, banco, web, mobile, IoT
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/larialprata/controle-de-abastecimento">Controle de Abastecimento</a></h3>
-      <p>Auditoria de tanque em obra e melosa (caminhão-tanque). Monorepo com API, painel BI e app Expo com sync offline.</p>
+      <p>Registro e auditoria de combustível — tanque e caminhão-tanque. API, painel BI e app Expo com sync offline.</p>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
         <img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React Native" />
@@ -89,7 +89,7 @@ Não entrego só tela. Entrego o produto inteiro: **API, banco, web, mobile, IoT
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/larialprata/Estacao-Meteorologica">Estação Meteorológica</a></h3>
-      <p>Pipeline IoT: sensores MQTT → MySQL → API Node.js → dashboards de conforto ambiental, chuva, vento e UV.</p>
+      <p>IoT de ponta a ponta: MQTT → MySQL → API Node → dashboards de clima, chuva, vento e UV.</p>
       <p>
         <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
         <img src="https://img.shields.io/badge/MQTT-660166?style=flat-square&logo=eclipsemosquitto&logoColor=white" alt="MQTT" />
@@ -98,15 +98,13 @@ Não entrego só tela. Entrego o produto inteiro: **API, banco, web, mobile, IoT
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>Integrações & operação</h3>
-      <p>Backend Sienge → Supabase, portal de BI, gerencial de obras, extração automatizada de dados e disparo de mensagens.</p>
+      <h3><a href="https://github.com/larialprata/nyx">Nyx</a></h3>
+      <p>Minha parceira pessoal estilo Friday: chat, memória, Spotify, Health e PWA. Um lado mais solto do que eu gosto de criar.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-        <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+        <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA" />
       </p>
-      <p><a href="https://github.com/dimensionalengenharia">Ver org Dimensional →</a></p>
     </td>
   </tr>
 </table>
@@ -123,11 +121,11 @@ Não entrego só tela. Entrego o produto inteiro: **API, banco, web, mobile, IoT
 
 | Camada | Ferramentas |
 |:------:|:------------|
-| **Frontend** | React, TypeScript, Vite, Tailwind, Zustand |
+| **Frontend** | React, TypeScript, Vite, Tailwind |
 | **Mobile** | React Native, Expo, SQLite offline |
-| **Backend** | NestJS, Express, Prisma, JWT, Swagger |
-| **Dados** | PostgreSQL, MySQL, Supabase, Excel/BI |
-| **IoT & infra** | MQTT / Mosquitto, Docker, PM2, GitHub Actions, VPS |
+| **Backend** | NestJS, Express, Prisma, JWT |
+| **Dados** | PostgreSQL, MySQL, Supabase |
+| **IoT & infra** | MQTT, Docker, Linux, GitHub Actions |
 
 </div>
 
@@ -136,21 +134,27 @@ Não entrego só tela. Entrego o produto inteiro: **API, banco, web, mobile, IoT
 ## Em números
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=larialprata&show_icons=true&theme=transparent&hide_border=true&title_color=E11D48&icon_color=E11D48&text_color=8B949E&ring_color=E11D48&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=larialprata&layout=compact&theme=transparent&hide_border=true&title_color=E11D48&text_color=8B949E&langs_count=6" alt="Top languages" />
+  <a href="https://github.com/larialprata">
+    <img src="https://github-readme-stats.vercel.app/api?username=larialprata&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats" />
+  </a>
+  <a href="https://github.com/larialprata">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=larialprata&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
+  </a>
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=larialprata&theme=transparent&hide_border=true&ring=E11D48&fire=E11D48&currStreakLabel=E11D48&sideLabels=8B949E&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com/?user=larialprata&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </div>
 
 ---
 
 ## Agora
 
-- 🔭 Construindo sistemas de operação para engenharia — equipamentos, combustível e telemetria
-- 🌱 Aprofundando Linux, infra e arquitetura de produtos em produção
-- 💡 Gosto de problemas feios do mundo real: sync offline, IoT, auditoria e dado que precisa bater
+- 🎓 Cursando **Engenharia de Software**
+- 💼 Desenvolvedora na Dimensional Engenharia
+- 🔭 Construindo sistemas full stack — web, mobile, APIs e IoT
+- 🌱 Estudando Linux, infra e como deixar produto mais sólido em produção
+- ⚡ Curiosidade constante: se quebra no mundo real, eu quero entender por quê
 
 ---
 
@@ -158,7 +162,7 @@ Não entrego só tela. Entrego o produto inteiro: **API, banco, web, mobile, IoT
 
 ### Vamos conversar?
 
-Sistemas, integrações, IoT ou um produto que precisa sair do papel e funcionar no campo.
+Seja um projeto, uma ideia ou só trocar figura sobre código.
 
 [![Email](https://img.shields.io/badge/Enviar_e--mail-E11D48?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lari.alalprata@gmail.com)
 [![GitHub](https://img.shields.io/badge/Seguir_no_GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/larialprata)
